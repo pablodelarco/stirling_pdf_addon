@@ -1,5 +1,5 @@
 name: "Stirling PDF"
-version: "1.0.1"
+version: "1.0.2"
 slug: "stirling_pdf"
 description: "Locally hosted web application that allows you to perform various operations on PDF files."
 arch:
