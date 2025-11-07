@@ -8,8 +8,8 @@ arch:
 startup: application
 boot: auto
 ports:
-  8282/tcp: 8080
-webui: "http://[HOST]:[PORT:8282]"
+  8080/tcp: 8080
+webui: "http://[HOST]:[PORT:8080]"
 ingress: false
 host_network: false
 options: {}
